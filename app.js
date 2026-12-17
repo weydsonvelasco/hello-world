@@ -1,1 +1,1 @@
-oc get network.operator cluster -o jsonpath='{.spec.defaultNetwork.openshiftSDNConfig.mode}'
+oc -n openshift-ingress-operator get ingresscontroller default -o jsonpath='{.status.endpointPublishingStrategy.type}'
